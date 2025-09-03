@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chest Allergy Clinic - Expert Lung & Allergy Care</title>
+    <meta name="description" content="Chest Allergy Clinic in Gorakhpur, led by Dr. Najibullah Khan. Specializing in Asthma, Allergy, and Tuberculosis care with in-house X-Ray, Lab, and ICU facilities.">
+    <meta name="keywords" content="Chest Specialist Gorakhpur, Allergy Clinic, Asthma Treatment, Dr. Najibullah Khan, Tuberculosis Doctor, Best Chest Doctor">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0V4LLanw2qksYuGWnAVdaWgajkj70z86V+p9zz5Y5fow3d2zK6Lg3lBqM2Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <style>
+        /* General Styling & Color Palette */
+        :root {
+            --primary-color: #007B8A; /* Teal */
+            --secondary-color: #6CC5B3; /* Light Teal/Green */
+            --accent-color: #F8B400; /* Subtle Gold/Yellow for highlights */
+            --dark-text: #2C3E50; /* Dark Blue-Gray */
+            --light-text: #7F8C8D; /* Muted Gray */
+            --background-light: #F8F9FA; /* Light Gray Background */
+            --background-dark: #ECF0F1; /* Slightly darker light gray */
+            --white-color: #FFFFFF;
+            --border-radius: 10px;
+            --shadow-light: 0 4px 15px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-text);
+            line-height: 1.7;
+            background-color: var(--background-light);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        section {
+            padding: 90px 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            font-size: 2.8rem;
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--primary-color);
+            color: var(--white-color);
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            cursor: pointer;
+            gap: 8px;
+        }
+
+        .btn:hover {
+            background-color: #005f6b;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 123, 138, 0.3);
+        }
+        
+        .btn i {
+            font-size: 1.2em;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: var(--white-color);
+            padding: 18px 0;
+            position: sticky; /* Changed to sticky for modern feel */
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .nav-logo i {
+            color: var(--secondary-color);
+            font-size: 1.4em;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links li {
+            margin-left: 35px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 600;
+            font-size: 1.05rem;
+            position: relative;
+            transition: color 0.3s ease;
+            padding: 5px 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--secondary-color);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+        
+        /* Hamburger Menu for Mobile */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            width: 30px;
+            height: 22px;
+            justify-content: space-between;
+        }
+        .menu-toggle .bar {
+            width: 100%;
+            height: 3px;
+            background-color: var(--primary-color);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        .menu-toggle.active .bar:nth-child(1) {
+            transform: rotate(-45deg) translate(-5px, 6px);
+        }
+        .menu-toggle.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .menu-toggle.active .bar:nth-child(3) {
+            transform: rotate(45deg) translate(-5px, -6px);
+        }
+
+        /* Hero Section (Home) */
+        .hero {
+            height: 90vh; /* Slightly less than 100vh for breathing room */
+            background-image: linear-gradient(rgba(0, 123, 138, 0.6), rgba(0, 123, 138, 0.6)), url('images/banner.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white-color);
+            padding: 0 25px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 15px;
+            line-height: 1.1;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.6rem;
+            font-weight: 500;
+            margin-bottom: 40px;
+            max-width: 800px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+        }
+
+        .highlights-strip {
+            background-color: var(--white-color);
+            padding: 30px 0;
+            position: relative;
+            z-index: 10;
+            box-shadow: var(--shadow-light);
+            margin-top: -80px; /* Overlap with hero */
+            border-radius: var(--border-radius);
+            transform: translateY(40px); /* Lift it a bit for visual interest */
+        }
+        
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+        
+        .highlight-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px;
+            color: var(--dark-text);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .highlight-item i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .highlight-item:hover i {
+            transform: translateY(-5px) scale(1.05);
+            color: var(--secondary-color);
+        }
+
+        /* About Section */
+        #about {
+            background-color: var(--background-dark);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr; /* Image slightly larger */
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            padding: 15px;
+            background-color: var(--white-color);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-light);
+        }
+        .about-image img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .about-text p, .about-text ul {
+            margin-bottom: 18px;
+            color: var(--light-text);
+            font-size: 1.05rem;
+        }
+        
+        .about-text ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .about-text strong {
+            color: var(--dark-text);
+        }
+
+        /* Facilities Section */
+        #facilities {
+            background-color: var(--white-color);
+        }
+        
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .facility-card {
+            background-color: var(--white-color);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-light);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #eee;
+        }
+
+        .facility-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .facility-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        
+        .facility-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .facility-card-content {
+            padding: 30px;
+        }
+
+        .facility-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            font-size: 1.5rem;
+        }
+        
+        .facility-card p {
+            color: var(--light-text);
+            font-size: 0.98rem;
+        }
+        
+        /* Doctor's Profile Section */
+        #doctor {
+            background-color: var(--background-dark);
+        }
+        
+        .doctor-profile-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 60px;
+            background-color: var(--white-color);
+            padding: 50px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-light);
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .doctor-photo {
+            flex-shrink: 0;
+            position: relative;
+        }
+        
+        .doctor-photo img {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid var(--secondary-color);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .doctor-info h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .doctor-info h4 {
+            font-size: 1.3rem;
+            color: var(--dark-text);
+            margin: 5px 0 20px;
+            font-weight: 600;
+        }
+        
+        .doctor-info .doctor-bio {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: var(--light-text);
+        }
+        .expertise-section {
+            margin-bottom: 25px;
+        }
+        .expertise-section h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .expertise-list {
+            list-style: none;
+            padding-left: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px 20px;
+        }
+        .expertise-list li {
+            color: var(--dark-text);
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .expertise-list li i {
+            color: var(--secondary-color);
+        }
+        .education-section {
+            margin-top: 20px;
+            background-color: var(--background-light);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--secondary-color);
+        }
+        .education-section h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Contact Section */
+        #contact {
+            background-color: var(--white-color);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr; /* Map slightly larger */
+            gap: 50px;
+            align-items: flex-start;
+        }
+        
+        .contact-info-block, .contact-form-block {
+            background: var(--white-color);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-light);
+            border: 1px solid #eee;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 380px; /* Adjusted height to match new frame */
+            border-radius: var(--border-radius);
+            border: 0;
+            box-shadow: var(--shadow-light);
+        }
+        
+        .contact-info-block h3 {
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            font-size: 2rem;
+        }
+        
+        .contact-details p {
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+            color: var(--light-text);
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        
+        .contact-details p i {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-top: 3px;
+        }
+
+        .contact-details p a {
+            color: var(--dark-text);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-details p a:hover {
+            color: var(--primary-color);
+        }
+
+        .contact-info-block .cta-card {
+            background-color: var(--background-dark);
+            border-left: 5px solid var(--secondary-color);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            color: var(--dark-text);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .contact-info-block .cta-card i {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+        }
+        .contact-info-block .cta-card a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .contact-info-block .cta-card a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-form-block h3 {
+            margin-bottom: 25px;
+            color: var(--primary-color);
+            font-size: 2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            color: var(--dark-text);
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(0, 123, 138, 0.2);
+            outline: none;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        .form-group .btn {
+            width: 100%;
+            margin-top: 10px;
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: var(--dark-text);
+            color: var(--white-color);
+            padding: 60px 0 20px;
+            text-align: center;
+        }
+        
+        .footer .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            text-align: left;
+        }
+        
+        .footer h4 {
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .footer p, .footer a {
+            color: #bdc3c7;
+            text-decoration: none;
+            line-height: 2;
+            font-size: 0.95rem;
+        }
+        
+        .footer a:hover {
+            color: var(--white-color);
+            text-decoration: underline;
+        }
+        
+        .footer-col i {
+            margin-right: 10px;
+            color: var(--secondary-color);
+        }
+
+        .footer-bottom {
+            margin-top: 50px;
+            padding-top: 25px;
+            border-top: 1px solid #3d556e;
+            text-align: center;
+            color: #bdc3c7;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .navbar .container {
+                flex-wrap: wrap;
+            }
+            .nav-logo {
+                width: 100%;
+                text-align: center;
+                margin-bottom: 15px;
+                justify-content: center;
+            }
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background-color: var(--white-color);
+                box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+                border-radius: var(--border-radius);
+                position: absolute;
+                top: 100%; /* Below the logo */
+                left: 0;
+                padding: 20px 0;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .nav-links li {
+                margin: 10px 0;
+                text-align: center;
+            }
+            .nav-links a {
+                padding: 10px 0;
+                display: block;
+            }
+            .menu-toggle {
+                display: flex;
+                position: absolute;
+                right: 25px;
+                top: 30px;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+            .hero p {
+                font-size: 1.4rem;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .about-content, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .doctor-profile-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 30px;
+            }
+            
+            .about-image {
+                text-align: center;
+            }
+            .doctor-photo img {
+                width: 200px;
+                height: 200px;
+            }
+            .contact-info-block, .contact-form-block {
+                padding: 30px;
+            }
+            .map-container iframe {
+                height: 350px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                height: 80vh;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero p {
+                font-size: 1.1rem;
+            }
+            .highlights-strip {
+                margin-top: -60px;
+                padding: 20px 0;
+                transform: translateY(30px);
+            }
+            .highlight-item {
+                font-size: 0.95rem;
+            }
+            .highlight-item i {
+                font-size: 2rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+                margin-bottom: 40px;
+            }
+            .about-content {
+                gap: 30px;
+            }
+            .about-image img {
+                height: 300px;
+            }
+            .about-text h3 {
+                font-size: 1.5rem;
+            }
+            .doctor-info h2 {
+                font-size: 2rem;
+            }
+            .doctor-info h4 {
+                font-size: 1.1rem;
+            }
+            .expertise-list {
+                grid-template-columns: 1fr;
+                text-align: left;
+            }
+            .expertise-section h3, .education-section h3 {
+                justify-content: center;
+            }
+            .education-section p {
+                text-align: left;
+            }
+            .contact-info-block h3, .contact-form-block h3 {
+                font-size: 1.6rem;
+            }
+            .map-container iframe {
+                height: 300px;
+            }
+            .footer .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .footer-col {
+                padding-bottom: 20px;
+                border-bottom: 1px solid #3d556e;
+            }
+            .footer-col:last-child {
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#home" class="nav-logo"><i class="fas fa-lungs"></i> Chest Allergy Clinic</a>
+                <div class="menu-toggle">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#doctor">Doctor</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Chest Allergy Clinic</h1>
+            <p>Caring for Your Lungs, Health, and Happiness. Expert solutions for Asthma, Allergies & TB.</p>
+            <a href="#contact" class="btn"><i class="fas fa-calendar-alt"></i> Book Appointment</a>
+        </section>
+        
+        <div class="container highlights-strip">
+            <div class="highlights-grid">
+                <div class="highlight-item">
+                    <i class="fas fa-x-ray"></i>
+                    <span>X-Ray Diagnostics</span>
+                </div>
+                <div class="highlight-item">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>ICU Support</span>
+                </div>
+                <div class="highlight-item">
+                    <i class="fas fa-pills"></i>
+                    <span>Medical Shop</span>
+                </div>
+                <div class="highlight-item">
+                    <i class="fas fa-syringe"></i>
+                    <span>Blood Testing</span>
+                </div>
+                <div class="highlight-item">
+                    <i class="fas fa-allergies"></i>
+                    <span>Allergy Care</span>
+                </div>
+            </div>
+        </div>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title">About Our Clinic</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Your Partner in Respiratory Health</h3>
+                        <p><strong>Chest Allergy Clinic</strong> is a trusted care center in Gorakhpur, offering modern facilities such as X-Ray, Blood Testing, a well-stocked Medical Shop, advanced ICU support, and specialized treatment for Asthma, Allergy, and Tuberculosis. Our unwavering mission is to provide compassionate, expert care utilizing the latest medical technology to ensure your well-being.</p>
+                        <p>We are committed to creating a warm and welcoming environment where patients feel understood and receive personalized attention for their unique health needs.</p>
+                        <ul>
+                            <li><strong>Clinic Registration Number:</strong> 43683 (MCI-UP)</li>
+                            <li><strong>Address:</strong> 11, Betiahata Rd, Betiahata, Gorakhpur, Uttar Pradesh 273001 <br><em>(Hanuman Mandir se Rustampur jane wle road par, Petrol Pump ke peeche)</em></li>
+                            <li><strong>Clinic Timings:</strong> 10:00 AM – 5:00 PM</li>
+                            <li><strong>Appointment Info:</strong> Please call <strong>8127981710</strong> at 9:00 AM to book your slot.</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/banner.jpg" alt="Modern Chest Allergy Clinic Interior">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="facilities">
+            <div class="container">
+                <h2 class="section-title">Our State-of-the-Art Facilities</h2>
+                <div class="facilities-grid">
+                    <div class="facility-card">
+                        <img src="images/xray.jpg" alt="X-Ray Department">
+                        <div class="facility-card-content">
+                            <h3><i class="fas fa-x-ray"></i> X-Ray Department</h3>
+                            <p>Equipped with modern digital X-ray technology for accurate and swift diagnostics of chest-related conditions, ensuring precise identification of respiratory issues.</p>
+                        </div>
+                    </div>
+                    <div class="facility-card">
+                        <img src="images/lab.jpg" alt="Blood Test Lab">
+                        <div class="facility-card-content">
+                            <h3><i class="fas fa-vial"></i> Blood Test Lab</h3>
+                            <p>Our in-house laboratory provides quick, reliable, and comprehensive blood testing services essential for thorough patient evaluation and treatment planning.</p>
+                        </div>
+                    </div>
+                    <div class="facility-card">
+                        <img src="images/icu.jpg" alt="ICU Facility">
+                        <div class="facility-card-content">
+                            <h3><i class="fas fa-heartbeat"></i> ICU Facility</h3>
+                            <p>Dedicated critical care support with advanced monitoring systems and experienced staff for patients requiring intensive medical attention and immediate care.</p>
+                        </div>
+                    </div>
+                    <div class="facility-card">
+                        <img src="images/pharmacy.jpg" alt="In-house Medical Shop">
+                        <div class="facility-card-content">
+                            <h3><i class="fas fa-prescription-bottle-alt"></i> In-house Medical Shop</h3>
+                            <p>A convenient and fully stocked on-site pharmacy, ensuring immediate access to all prescribed medications for your treatment plan.</p>
+                        </div>
+                    </div>
+                     <div class="facility-card">
+                        <img src="images/allergy-test.jpg" alt="Allergy & Asthma Testing">
+                        <div class="facility-card-content">
+                            <h3><i class="fas fa-allergies"></i> Allergy & Asthma Testing</h3>
+                            <p>Specialized diagnostic services including spirometry and allergy tests to accurately identify triggers and effectively manage asthma and allergic conditions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="doctor">
+            <div class="container">
+                <h2 class="section-title">Meet Our Leading Specialist</h2>
+                <div class="doctor-profile-card">
+                    <div class="doctor-photo">
+                        <img src="images/doctor-profile.jpg" alt="Dr. Najibullah Khan - Pulmonologist in Gorakhpur">
+                    </div>
+                    <div class="doctor-info">
+                        <h2>Dr. Najibullah Khan</h2>
+                        <h4>MBBS, MD (Pulmonology)</h4>
+                        <p class="doctor-bio">
+                            With <strong>10 years of experience</strong>, Dr. Najibullah Khan is a renowned Pulmonologist, currently a consultant at Ahmads Hospital, Uchwa, and the leading specialist at Chest Allergy Clinic. He is highly regarded for his attention to accurate diagnosis and for treating patients empathetically, having handled numerous complex medical cases across India.
+                        </p>
+
+                        <div class="expertise-section">
+                            <h3><i class="fas fa-star"></i> Areas of Expertise</h3>
+                            <ul class="expertise-list">
+                                <li><i class="fas fa-check-circle"></i> Advanced COPD</li>
+                                <li><i class="fas fa-check-circle"></i> Chronic Bronchial Asthma/ABPA</li>
+                                <li><i class="fas fa-check-circle"></i> Interstitial Lung Diseases (ILD)</li>
+                                <li><i class="fas fa-check-circle"></i> Lung Cancer Diagnosis</li>
+                                <li><i class="fas fa-check-circle"></i> Allergy & Allergen Immunotherapy</li>
+                                <li><i class="fas fa-check-circle"></i> Pleural Effusion/Empyema</li>
+                                <li><i class="fas fa-check-circle"></i> Sleep Disorder Treatment</li>
+                                <li><i class="fas fa-check-circle"></i> Chest and Respiratory Diseases</li>
+                            </ul>
+                        </div>
+
+                        <div class="expertise-section">
+                            <h3><i class="fas fa-procedures"></i> Key Procedures & Treatments</h3>
+                            <ul class="expertise-list">
+                                <li><i class="fas fa-check-circle"></i> Bronchoscopy & TBLB Biopsy</li>
+                                <li><i class="fas fa-check-circle"></i> Endobronchial Ultrasound (EBUS)</li>
+                                <li><i class="fas fa-check-circle"></i> Thoracoscopy</li>
+                                <li><i class="fas fa-check-circle"></i> CT Guided Procedures</li>
+                                <li><i class="fas fa-check-circle"></i> Polysomnography (Sleep Study)</li>
+                                <li><i class="fas fa-check-circle"></i> COVID-19 Treatment</li>
+                            </ul>
+                        </div>
+
+                        <div class="education-section">
+                             <h3><i class="fas fa-graduation-cap"></i> Education & Achievements</h3>
+                             <p>Dr. Khan completed his <strong>MBBS and MD in Pulmonology</strong> from highly reputed institutes. He is actively involved in medical research, has published numerous papers, and has participated in various workshops, staying at the forefront of pulmonology advancements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2 class="section-title">Get in Touch With Us</h2>
+                <div class="contact-grid">
+                    <div class="contact-info-block">
+                        <h3>Contact Information</h3>
+                        <div class="contact-details">
+                            <p><i class="fas fa-map-marker-alt"></i> 11, Betiahata Rd, Betiahata, Gorakhpur,<br>Uttar Pradesh 273001</p>
+                            <p><i class="fas fa-phone-alt"></i> For Appointments: <a href="tel:8127981710">8127981710</a></p>
+                            <p><i class="fas fa-clock"></i> Clinic Hours: 10:00 AM – 5:00 PM (Monday - Saturday)</p>
+                            <p><i class="fas fa-calendar-check"></i> Call for Appointments at 9 AM daily.</p>
+                        </div>
+                        
+                        <div class="cta-card">
+                            <i class="fas fa-info-circle"></i> Don't hesitate to call us for any queries or to schedule your visit!
+                        </div>
+
+                        <div class="map-container" style="margin-top: 30px;">
+                           <iframe src="https://maps.google.com/maps?q=Chest%20Allergy%20Clinic,%2011,%20Betiahata%20Rd,%20Betiahata,%20Gorakhpur,%20Uttar%20Pradesh%20273001&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                    <div class="contact-form-block">
+                        <h3>Send Us a Message</h3>
+                        <form action="#">
+                            <div class="form-group">
+                                <input type="text" name="name" placeholder="Your Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" name="phone" placeholder="Your Phone Number (e.g., +91 9876543210)" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="email" placeholder="Your Email Address (Optional)">
+                            </div>
+                            <div class="form-group">
+                                <textarea name="message" placeholder="Type your message or inquiry here..." required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4><i class="fas fa-clinic-medical"></i> Chest Allergy Clinic</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 11, Betiahata Rd, Betiahata,<br>Gorakhpur, Uttar Pradesh 273001</p>
+                <p><i class="fas fa-calendar-alt"></i> Reg. No: 43683 (MCI-UP)</p>
+            </div>
+            <div class="footer-col">
+                <h4><i class="fas fa-link"></i> Quick Links</h4>
+                <p><a href="#about">About Us</a></p>
+                <p><a href="#facilities">Our Facilities</a></p>
+                <p><a href="#doctor">Meet Our Doctor</a></p>
+                <p><a href="#contact">Contact Us</a></p>
+            </div>
+            <div class="footer-col">
+                <h4><i class="fas fa-handshake"></i> Patient Care</h4>
+                <p><i class="fas fa-phone-alt"></i> For Appointments: <a href="tel:8127981710">8127981710</a></p>
+                <p><i class="fas fa-clock"></i> Clinic Timings: 10 AM - 5 PM</p>
+                <p><i class="fas fa-info-circle"></i> Call at 9 AM for booking.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Chest Allergy Clinic. All Rights Reserved. Designed with <i class="fas fa-heart" style="color:#e74c3c;"></i> for better health.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // JavaScript for mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active'); // Toggle class for hamburger icon animation
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
